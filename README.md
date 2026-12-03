@@ -43,3 +43,11 @@ Alternatively, you can also manually replace [Asset.png](./resources/img/Asset.p
 - <a href='https://www.freepik.com/vectors/christmas'>Christmas vector created by freepik - www.freepik.com</a>
 - <a href='https://www.freepik.com/vectors/background'>Background vector created by brgfx - www.freepik.com</a>
 - <a href='https://www.freepik.com/vectors/halloween'>Halloween vector created by vectorpouch - www.freepik.com</a>
+
+---
+
+## Author
+
+**Sunmughan Swamy** — Founder and CEO, [Codeair Software Solutions](https://codeair.tech)
+
+GitHub: https://github.com/sunmughan
